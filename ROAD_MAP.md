@@ -890,8 +890,8 @@ Mỗi ngày 2–3 tiếng. Mình chia theo output cụ thể.
 | 3   | Viết SRS platform                      | `srs-platform.md`                                          |
 | 4   | Viết service boundary                  | `service-boundaries.md`                                    |
 | 5   | Viết ADR 0001–0004                     | polyrepo, Spring Boot, DB per service, double-entry ledger |
-| 6   | Tạo `fintech-local-dev` Docker Compose | PostgreSQL, Redis, Kafka, Jaeger                           |
-| 7   | Tạo `fintech-common-java`              | common error, response, correlation ID, logging            |
+| 6   | Tạo `fintech-local-dev` Docker Compose | Done: PostgreSQL, Redis, Kafka, Kafka UI, Jaeger, service DB init, healthcheck script |
+| 7   | Tạo `fintech-common-java`              | Done: common error, response, correlation ID filter/MDC, logging helpers, tests |
 
 Kết quả tuần 1:
 

@@ -1,6 +1,4 @@
 
----
-
 # ADR 0002 — Use Java and Spring Boot
 
 ## Status

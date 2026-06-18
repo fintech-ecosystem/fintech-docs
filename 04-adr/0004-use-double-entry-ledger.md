@@ -1,6 +1,4 @@
 
----
-
 # ADR 0004 — Use Double-Entry Ledger
 
 ## Status
